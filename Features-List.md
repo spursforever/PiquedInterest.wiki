@@ -20,6 +20,16 @@
 - When users click on a pin, it will lead them to a pin detail page
 - logged-in users can add and remove a pin from its board
 
+## Comments
+- user should be able to see all the comments including the ones from the other users posted on the pin detail page
+- user should be able to create, update, and delete a comment
+
+
+# Later Features
+## Comments
+- user should be able to create, update, and delete a comment
+- user should be able to see all the comments posted on the pin detail page
+
 ## Boards
 - logged-in user can view, create, edit, and delete a board
 - logged-in user will see their pin inside the board
@@ -28,11 +38,6 @@
 - logged-in users can add their favorite pin into their board
 - In the board page, logged-in users can remove their pin
 
-# Later Features
-## Comments
-- user should be able to create, update, and delete a comment
-- user should be able to see all the comments posted on the pin detail page
-
 ## Following
 - User should able to follow and unfollow other users
 
@@ -40,5 +45,8 @@
 ## Search Bar
 - logged-user can search for a specific pin
 
+## Messaging
+- logged-in users can send message to another user
+
 ## Notifications
-- logged-in users are notified whenever a user follows him or her.
+- logged-in user is notified whenever another user messages him or her.
