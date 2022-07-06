@@ -31,8 +31,14 @@
 - D: I want to be able to delet the comments made by me.
 
 # Follow (Future Feature)
-- R: I should see who I am following and who is following me
-- C or U: I want to be able to follow other users
+- R: I should see who I am following and whoever is following me
+- U: I want to be able to follow other users
 - D: I should be able to remove users who are following me and the users whom I am following.
+
+# Search (Future Feature)
+- R: I want to be able to search the pin that I am looking for
+
+# Notifications (Future Feature)
+- R: I should be notified when another user follows me
 
 
