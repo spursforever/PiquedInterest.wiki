@@ -1,4 +1,3 @@
-...
 ## Home Page
 ![image](https://user-images.githubusercontent.com/94093737/177453134-b99239b3-9cc3-46f6-9528-ee19d7db66e8.png)
 
