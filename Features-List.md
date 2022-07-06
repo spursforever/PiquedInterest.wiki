@@ -1,3 +1,5 @@
+# MVP Features
+
 ## User Authentication 
 - User can log in and log out of the site
 - User can sign up as a new account
@@ -22,9 +24,21 @@
 - logged-in user can view, create, edit, and delete a board
 - logged-in user will see their pin inside the board
 
-## Bonus Features
-- Comments
-- Search Bar
-- User being able to follow with each other
-- Likes
-- Notifications
+## Pin_Board
+- logged-in users can add their favorite pin into their board
+- In the board page, logged-in users can remove their pin
+
+# Later Features
+## Comments
+- user should be able to create, update, and delete a comment
+- user should be able to see all the comments posted on the pin detail page
+
+## Following
+- User should able to follow and unfollow other users
+
+# Bonus Feature
+## Search Bar
+- logged-user can search for a specific pin
+
+## Notifications
+- logged-in users are notified whenever a user follows him or her.
