@@ -1,4 +1,4 @@
-![PiquedInterest](https://user-images.githubusercontent.com/94093737/177605484-e9618ad9-a80f-4147-8d1e-075057f7ebe3.png)
+![PiquedInterest](https://user-images.githubusercontent.com/94093737/177690728-cab57064-ddae-4067-8127-009842f2a6bb.png)
 
 
 
@@ -9,7 +9,7 @@
 | first_name | varchar | not null |
 | last_name | varchar | not null |
 | email | varchar | not null, unique |
-| password | varchar | not null, unique |
+| hashed_password | varchar | not null, unique |
 | profile_pic | varchar | not null |
 | created_at | timestamp | not null |
 | updated_at | timestamp | not null |
@@ -33,7 +33,7 @@
 | column name | column type | constraints |
 |-------------|-------------|-------------|
 | id | integer | not null, primary key |
-| content | varchar(2000) | not null |
+| content | text | not null |
 | user_id | integer | not null |
 | pin_id | integer | not null |
 | created_at | timestamp | not null |
