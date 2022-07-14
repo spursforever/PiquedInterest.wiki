@@ -1,5 +1,4 @@
-![PiquedInterest](https://user-images.githubusercontent.com/94093737/177690728-cab57064-ddae-4067-8127-009842f2a6bb.png)
-
+![PiquedInterest](https://user-images.githubusercontent.com/94093737/179028884-e449c221-fd95-485b-a073-8dc11b2db5f6.png)
 
 
 ## `users`
@@ -22,7 +21,6 @@
 | title| string | not null |
 | description | text | not null |
 | img_url | varchar(2000) | not null |
-| link | varchar(2000)| |
 | user_id | integer | not null |
 | created_at | timestamp | not null |
 | updated_at | timestamp | not null |
